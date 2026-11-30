@@ -12,13 +12,13 @@
 
 const API = {
 
-    employees: "/employees",
+    employees: "https://attendance-geofencing-uxtn.onrender.com/employees",
 
-    departments: "/departments",
+    departments: "https://attendance-geofencing-uxtn.onrender.com/departments",
 
-    offices: "/office-locations",
+    offices: "https://attendance-geofencing-uxtn.onrender.com/office-locations",
 
-    attendance: "/attendances"
+    attendance: "https://attendance-geofencing-uxtn.onrender.com/attendances"
 
 };
 
