@@ -28,7 +28,11 @@ const rememberMe = document.getElementById("rememberMe");
 // API
 // =========================================================
 
-const LOGIN_API = "https://attendance-geofencing-uxtn.onrender.com/auth/login";
+const API_BASE_URL = window.location.hostname === "localhost"
+    ? ""
+    : "https://attendance-geofencing-uxtn.onrender.com";
+
+const LOGIN_API = `${API_BASE_URL}/auth/login`;
 
 
 // =========================================================
