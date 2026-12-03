@@ -10,16 +10,15 @@
 
    ========================================================= */
 
+const API_BASE_URL = window.location.hostname === "localhost"
+    ? ""
+    : "https://attendance-geofencing-uxtn.onrender.com";
+
 const API = {
-
-    employees: "https://attendance-geofencing-uxtn.onrender.com/employees",
-
-    departments: "https://attendance-geofencing-uxtn.onrender.com/departments",
-
-    offices: "https://attendance-geofencing-uxtn.onrender.com/office-locations",
-
-    attendance: "https://attendance-geofencing-uxtn.onrender.com/attendances"
-
+    employees: `${API_BASE_URL}/employees`,
+    departments: `${API_BASE_URL}/departments`,
+    offices: `${API_BASE_URL}/office-locations`,
+    attendance: `${API_BASE_URL}/attendances`
 };
 
 
